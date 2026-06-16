@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.pytest_cache/
+# large downloaded seismic data
+data/*.segy
+data/*.sgy
+data/marmousi*

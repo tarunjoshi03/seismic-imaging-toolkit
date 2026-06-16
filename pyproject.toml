@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "seisproc"
+version = "1.0.0"
+description = "Open-source seismic processing and imaging toolkit: velocity analysis, NMO, stacking, migration"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "Tarun Joshi"}]
+keywords = ["seismic", "geophysics", "imaging", "migration", "velocity-analysis", "nmo", "marmousi"]
+dependencies = ["numpy>=1.21", "scipy>=1.7", "matplotlib>=3.4"]
+
+[project.optional-dependencies]
+segy = ["segyio>=1.9"]
+
+[tool.setuptools.packages.find]
+include = ["seisproc*"]
